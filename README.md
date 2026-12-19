@@ -61,7 +61,7 @@ Zero dependencies; requires Python 3.10 or newer.
 
 ## Not supported
 
-No automatic repair of broken entrys; they are listed instead.
+Only ZIP and tar archives are read; broken entries are listed, not repaired.
 
 ## Reporting issues
 
